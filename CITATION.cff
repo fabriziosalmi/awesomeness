@@ -1,0 +1,24 @@
+cff-version: 1.2.0
+type: software
+message: "If you use awesomeness in research, benchmarks, or production documentation, please cite it as below."
+title: "awesomeness"
+abstract: "List of awesome open source projects"
+authors:
+  - family-names: "Salmi"
+    given-names: "Fabrizio"
+    alias: "fabriziosalmi"
+repository-code: "https://github.com/fabriziosalmi/awesomeness"
+url: "https://github.com/fabriziosalmi/awesomeness"
+license: "CC0-1.0"
+version: "0.1.0"
+date-released: "2025-09-06"
+keywords:
+  - "awesome"
+  - "awesome-list"
+  - "curated-list"
+  - "devops"
+  - "open-source"
+  - "self-hosted"
+  - "sysadmin"
+  - "tools"
+  - "automation"
